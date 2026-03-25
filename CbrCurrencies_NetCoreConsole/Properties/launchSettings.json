@@ -1,8 +1,7 @@
 {
   "profiles": {
     "CbrCurrencies_NetCoreConsole": {
-      "commandName": "Project",
-      "commandLineArgs": "12.03.2026"
+      "commandName": "Project"
     }
   }
 }
